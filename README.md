@@ -12,7 +12,6 @@
 - [Key Files](#key-files)
 - [References](#references)
 - [Authors and Contributors](#authors-and-contributors)
-- [Notes](#notes)
 
 Storage for my robotics project code. Currently disorganized — an organized version is planned. Some code was corrupted and is being recovered piece by piece.
 
@@ -56,12 +55,3 @@ Robotics4 (git backed up)/
 ## Authors and Contributors
 
 - [Aidan Carrier](https://github.com/ArcKnight01): Author.
-
-## Notes
-
-- Many files have `(2)` duplicate copies, and `USB Drive/` largely duplicates `Aidan C/` and `OpenMV/`.
-- See also `../Robotics4 - modified on 8-9-2023/`, a later non-git copy.
-
-## Notes
-
-- The README from before the coding-standards reformat is kept as [`README_OLD.md`](README_OLD.md).
