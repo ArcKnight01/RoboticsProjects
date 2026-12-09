@@ -1,11 +1,13 @@
-<h1 align="center">Robotics4</h1>
+<h1 align="center">RoboticsProjects</h1>
 
 <p align="center">
   <a href="https://www.arduino.cc/"><img src="https://img.shields.io/badge/platform-Arduino-00878F" alt="Arduino" /></a>
   <a href="https://openmv.io/"><img src="https://img.shields.io/badge/camera-OpenMV-2B2B2B" alt="OpenMV" /></a>
 </p>
 
-Backup of Robotics course work: Arduino sketches (`.ino`) and OpenMV camera Python scripts.
+Storage for my robotics project code (local folder: Robotics4): Robotics course work as Arduino sketches (`.ino`) and OpenMV camera Python scripts.
+
+Currently disorganized — an organized version is planned. Some code was corrupted and is being recovered piece by piece. Created September 2022.
 
 ## Usage
 
